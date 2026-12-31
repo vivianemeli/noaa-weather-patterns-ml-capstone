@@ -119,4 +119,4 @@ The analysis is based on a relatively small dataset covering a limited period an
 
 A detailed discussion of the project, methodology, findings and lessons learned will be available here:
 
-**[Read the full project blog post](BLOG_POST_LINK_TO_BE_ADDED)**
+**[Read the full project blog post](https://medium.com/@vivianemeli/decoding-weather-patterns-what-can-machine-learning-really-tell-us-about-the-weather-b6d19b620520)**
